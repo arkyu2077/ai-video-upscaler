@@ -261,6 +261,20 @@ No. The result has the same frame rate, length and audio as the original.
 **Why can't I use the API with the free credits?**
 The API and MCP upscaling tools are for accounts that have bought credits or subscribed. Any account can sign in to the MCP server and check its balance.
 
+## Guides & Use Cases
+
+- [Unblur Video Online](https://videoupscaler.co/unblur-video) — Recover edges, text, and facial detail from soft or out-of-focus footage
+- [4K AI Video Upscaler](https://videoupscaler.co/4k-video-upscaler) — Upscale 720p and 1080p clips to 4K 60fps in the browser
+- [Upscale Video to 1080p](https://videoupscaler.co/upscale-video-to-1080p) — Convert 480p and 720p recordings to sharp 1080p HD
+- [Fix Pixelated Video](https://videoupscaler.co/fix-pixelated-video) — Clean up compression blocks, banding, and low-bitrate artifacts
+- [Video Upscaling Handbook](https://arkyu2077.github.io/video-upscaling-guide/) — Vendor-neutral technical guides on VSR, batching, and workflow automation
+
+## SDKs, Documentation & Ecosystem Mirrors
+
+- **Documentation & Packages:** [Read the Docs](https://videoupscaler.readthedocs.io/en/latest/) · [PyPI (`videoupscaler-sdk`)](https://pypi.org/project/videoupscaler-sdk/) · [Docker Hub](https://hub.docker.com/r/dongdong1996/videoupscaler) · [jsDelivr CDN](https://www.jsdelivr.com/package/npm/videoupscaler) · [Open Source Insights (`deps.dev`)](https://deps.dev/npm/n8n-nodes-videoupscaler)
+- **Research & Benchmarks:** [Zenodo Technical Record (DOI)](https://zenodo.org/records/23913038) · [Weights & Biases Benchmark Report](https://wandb.ai/arkyu2077-o/4k-video-upscaler-benchmark/reports/FlashVSR-4K-Cloud-Native-4K-AI-Video-Upscaler-Workflow-Automation-Benchmark--VmlldzoxODI0Nzc0Mw) · [Replicate Model Page](https://replicate.com/aigc_hacker_house/4k-video-upscaler)
+- **Workflow & Restoration Notes:** [Google Sites Guide](https://sites.google.com/view/video-upscaling-guide/enhance-video-quality-online) · [n8n/Make/MCP Automation Note](https://telegra.ph/Automating-4K-AI-Video-Upscaling-with-n8n-Make-Zapier--Model-Context-Protocol-MCP-11-03) · [480p/720p to 4K 60fps Guide](https://telegra.ph/How-to-Upscale-480p-and-720p-Videos-to-4K-60fps-Online-Without-Compression-Artifacts-11-03) · [Temporal Anime & Blur Restoration](https://telegra.ph/Restoring-Blurry-Footage-and-Upscaling-Anime-to-4K-Temporal-AI-Video-Enhancement-Guide-11-03) · [Japanese 4K Upscaling Guide](https://telegra.ph/AI%E9%AB%98%E7%94%BB%E8%B3%AA%E5%8C%96%E3%81%A7%E5%8F%A4%E3%81%84%E5%8B%95%E7%94%BB%E3%82%84%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%924K%E3%81%AB%E3%82%A2%E3%83%83%E3%83%97%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89-11-03) · [Restoring Old Family Videos](https://videoupscalerguide.wordpress.com/2026/10/21/restore-old-family-videos-workflow/) · [1080p to 4K Source Checklist](https://videoupscalerguide.wordpress.com/2026/10/21/1080p-to-4k-source-checklist/) · [Upscaling Anime Without Halos](https://videoupscalerguide.wordpress.com/2026/10/21/upscale-anime-without-halos/) · [Creator AI Studio Notes (Apple Podcasts)](https://podcasts.apple.com/us/podcast/creator-ai-studio-notes/id6828781990)
+
 ## Links
 
 - Website: [videoupscaler.co](https://videoupscaler.co)
