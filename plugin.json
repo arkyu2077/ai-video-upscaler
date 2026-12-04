@@ -1,0 +1,18 @@
+{
+  "name": "video-upscaler",
+  "displayName": "VideoUpscaler",
+  "version": "1.0.0",
+  "description": "Upscale and enhance videos to 1080p, 2K, or 4K with AI super-resolution.",
+  "author": {
+    "name": "VideoUpscaler",
+    "url": "https://videoupscaler.co"
+  },
+  "homepage": "https://videoupscaler.co",
+  "repository": "https://github.com/arkyu2077/ai-video-upscaler",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Check my VideoUpscaler credit balance and per-second rates",
+    "Upscale this 720p video URL to 4K with face restoration",
+    "List my recent video upscaling tasks and show their download links"
+  ]
+}
