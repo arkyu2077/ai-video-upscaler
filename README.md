@@ -162,6 +162,22 @@ Add to `.vscode/mcp.json` ([example file](examples/mcp/vscode.json)). VS Code as
 </details>
 
 <details>
+<summary><b>Gemini CLI</b></summary>
+
+```bash
+gemini extensions install https://github.com/arkyu2077/ai-video-upscaler
+```
+</details>
+
+<details>
+<summary><b>Google Antigravity</b></summary>
+
+```bash
+agy plugin install https://github.com/arkyu2077/ai-video-upscaler
+```
+</details>
+
+<details>
 <summary><b>Other clients</b></summary>
 
 Any client that supports remote MCP servers over Streamable HTTP works. Clients that support MCP authorization sign in automatically; others send the header `Authorization: Bearer <your API key>`.
