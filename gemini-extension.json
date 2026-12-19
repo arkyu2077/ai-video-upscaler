@@ -1,0 +1,12 @@
+{
+  "name": "video-upscaler",
+  "version": "1.0.0",
+  "description": "Upscale and enhance videos to 1080p, 2K, or 4K with AI via VideoUpscaler remote MCP.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "videoupscaler": {
+      "httpUrl": "https://videoupscaler.co/api/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

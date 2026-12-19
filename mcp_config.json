@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "videoupscaler": {
+      "serverUrl": "https://videoupscaler.co/api/mcp"
+    }
+  }
+}
