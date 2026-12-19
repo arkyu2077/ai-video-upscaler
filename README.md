@@ -4,6 +4,8 @@
 
 <h1 align="center">AI Video Upscaler</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arkyu2077-ai-video-upscaler-4d61767f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arkyu2077-ai-video-upscaler-4d61767f)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arkyu2077/ai-video-upscaler/blob/main/examples/4K_AI_Video_Upscaling_Colab_Tutorial.ipynb)
 
 <p align="center">
